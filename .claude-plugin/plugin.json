@@ -1,0 +1,18 @@
+{
+  "name": "convex-patterns",
+  "description": "Convex serverless backend patterns including memory limits, validators, pagination, TypeScript patterns, and Clerk authentication integration with Stable Key system",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dennis",
+    "url": "https://github.com/pdbdnt"
+  },
+  "repository": "https://github.com/pdbdnt/convex-patterns-plugin",
+  "keywords": [
+    "convex",
+    "serverless",
+    "clerk",
+    "authentication",
+    "typescript",
+    "backend"
+  ]
+}
